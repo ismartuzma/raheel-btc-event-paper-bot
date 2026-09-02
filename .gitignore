@@ -1,0 +1,11 @@
+# Local Python environment and generated files
+venv/
+__pycache__/
+*.py[cod]
+
+# Streamlit local state and secrets (never deploy credentials)
+.streamlit/secrets.toml
+.streamlit/config.toml
+
+# Local paper-trading exports
+btc_event_v5.csv
