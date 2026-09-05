@@ -6,6 +6,9 @@ __pycache__/
 # Streamlit local state and secrets (never deploy credentials)
 .streamlit/secrets.toml
 .streamlit/config.toml
+.env
+.env.*
+!.env.example
 
 # Local paper-trading exports
 btc_event_v5.csv

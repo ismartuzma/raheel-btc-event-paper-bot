@@ -3,6 +3,7 @@ from datetime import datetime
 from dateutil.parser import isoparse
 from binance_data import candles,ticker,order_book_imbalance
 from model import predict
+from settings import BINANCE_SYMBOL, TRADING_MODE
 
 st.set_page_config(page_title='BTC Event V5',page_icon='₿',layout='wide')
 st.title('₿ BTC 5-Min Event Bot — V5')
